@@ -1,0 +1,6 @@
+{
+  "name": "Gingersnap",
+  "description": "An intercepting HTTP/HTTPS debugging proxy workbench with a built-in browser, live request interceptor, history log, repeater, intruder, sitemap, rewrite rules, decoder, and notes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
